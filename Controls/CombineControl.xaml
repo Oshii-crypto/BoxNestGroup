@@ -24,7 +24,7 @@
             Text="結合"
             FontWeight="Bold"
             />
-        <local:SelectPdfControl
+        <local:OpenPdfControl
             x:Name="_selectPdfControl"
             Grid.Column="1"
             Margin="2"
